@@ -2,7 +2,7 @@
 
 These are just rough notes as I learn or discover something.
 
-NOTE: After I wrote all the notes below, I discovered the syntax is that of MACRO-10.
+NOTE: After I wrote all the notes below, I discovered the syntax is that of MACRO-10. DEC's [1973 manual](https://archive.org/details/bitsavers_decpdp10TOguageHandbook021973AsmRefmacro_5710828) explains it.
 
 What is still lacking is the additional macros referenced by the `SEARCH	M6502` directive.
 
@@ -14,10 +14,11 @@ Global labels are defined with a following `::`.
 
 Local labels are defined with a following `:`.
 
-`:!` seems to indicate a forced global.
+`:!` also defines a local label, but the debugger (DDT) won't show it. `::!` would do the same for a global one.
 
-`=` sets a **reassignable symbol** (i.e. variable)
-`==` sets an **absolute symbol** (i.e. constant)
+`=` gives a symbol a value, which can be changed later.
+
+`==` does the same, but the debugger won't show the symbol. It doesn't make it a constant.
 
 The `^O20000` on line 32 is octal (i.e. `8192` or `$2000`)
 
@@ -71,9 +72,9 @@ every expansion of `INCW` will mint a new `%Q`.
 
 `IF2` is a conditional code block included during the second pass (when symbols have all been resolved)
 
-`SEARCH` tell the assembler to look for a library?
+`SEARCH` names a file of shared symbols and macros (a `UNIVERSAL` file), where the assembler looks for any name it can't find in this one.
 
-`SALL` suppresses listing of macro expansions?
+`SALL` keeps the expansions of macros and repeats out of the listing.
 
 Other directives to discuss: `IRPC`, `REPEAT`, `IFNDEF`, `ORG`, `.XCREF`, `.CREF`.
 

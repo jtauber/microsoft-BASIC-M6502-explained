@@ -1,0 +1,43 @@
+div.line_num {
+  width: 4ch;
+  text-align: right;
+  padding-right: 4ch;
+  color: #999;
+  user-select: none;
+}
+nav {
+  font-family: "IBM Plex Sans Condensed", sans-serif;
+  margin-bottom: 1em;
+}
+main {
+  font-family: "IBM Plex Mono", monospace;
+}
+main > div {
+  white-space: pre;
+}
+div.dir {
+  color: #696;
+}
+span.comment {
+  color: #99C;
+}
+span.dir, span.label {
+  font-weight: bold;
+}
+span.symbol {
+  color: #966;
+}
+span.delim {
+  color: #999;
+}
+span.op {
+  color: #33C;
+  font-weight: bold;
+}
+
+.depth-1 {
+  margin-left: 8ch;
+}
+.depth-2 {
+  margin-left: 16ch;
+}

@@ -20,28 +20,28 @@ LINGET -- READ A LINE NUMBER INTO LINNUM                      	  2497	 2538
 "LET" CODE.                                                   	  2539	 2654
 PRINT CODE.                                                   	  2655	 2851
 INPUT AND READ CODE.                                          	  2852	 3093
-THE NEXT CODE IS THE "NEXT CODE"                              	  3094	 3164
-FORMULA EVALUATION CODE.                                      	  3165	 3599
-DIMENSION AND VARIABLE SEARCHING.                             	  3600	 3780
-MULTIPLE DIMENSION CODE.                                      	  3781	 4076
-INTEGER ARITHMETIC ROUTINES.                                  	  4077	 4112
-FRE FUNCTION AND INTEGER TO FLOATING ROUTINES.                	  4113	 4134
-SIMPLE-USER-DEFINED-FUNCTION CODE.                            	  4135	 4236
-STRING FUNCTIONS.                                             	  4237	 4791
-PEEK, POKE, AND FNWAIT.                                       	  4792	 4846
-FLOATING POINT MATH PACKAGE CONFIGURATION.                    	  4847	 4900
-FLOATING POINT ADDITION AND SUBTRACTION.                      	  4901	 5166
-NATURAL LOG FUNCTION.                                         	  5167	 5263
-FLOATING MULTIPLICATION AND DIVISION.                         	  5264	 5464
-FLOATING POINT MOVEMENT ROUTINES.                             	  5465	 5560
-SIGN, SGN, FLOAT, NEG, ABS.                                   	  5561	 5599
-COMPARE TWO NUMBERS.                                          	  5600	 5641
-GREATEST INTEGER FUNCTION.                                    	  5642	 5695
-FLOATING POINT INPUT ROUTINE.                                 	  5696	 5810
-FLOATING POINT OUTPUT ROUTINE.                                	  5811	 6103
-EXPONENTIATION AND SQUARE ROOT FUNCTION.                      	  6104	 6154
-EXPONENTIATION FUNCTION.                                      	  6155	 6288
-POLYNOMIAL EVALUATOR AND THE RANDOM NUMBER GENERATOR.         	  6289	 6401
-SINE, COSINE AND TANGENT FUNCTIONS.                           	  6402	 6542
-ARCTANGENT FUNCTION.                                          	  6543	 6671
-SYSTEM INITIALIZATION CODE.                                   	  6672	 6955
+THE NEXT CODE IS THE "NEXT CODE"                              	  3094	 3163
+FORMULA EVALUATION CODE.                                      	  3164	 3598
+DIMENSION AND VARIABLE SEARCHING.                             	  3599	 3779
+MULTIPLE DIMENSION CODE.                                      	  3780	 4075
+INTEGER ARITHMETIC ROUTINES.                                  	  4076	 4111
+FRE FUNCTION AND INTEGER TO FLOATING ROUTINES.                	  4112	 4133
+SIMPLE-USER-DEFINED-FUNCTION CODE.                            	  4134	 4235
+STRING FUNCTIONS.                                             	  4236	 4790
+PEEK, POKE, AND FNWAIT.                                       	  4791	 4844
+FLOATING POINT MATH PACKAGE CONFIGURATION.                    	  4845	 4898
+FLOATING POINT ADDITION AND SUBTRACTION.                      	  4899	 5164
+NATURAL LOG FUNCTION.                                         	  5165	 5261
+FLOATING MULTIPLICATION AND DIVISION.                         	  5262	 5462
+FLOATING POINT MOVEMENT ROUTINES.                             	  5463	 5558
+SIGN, SGN, FLOAT, NEG, ABS.                                   	  5559	 5597
+COMPARE TWO NUMBERS.                                          	  5598	 5639
+GREATEST INTEGER FUNCTION.                                    	  5640	 5693
+FLOATING POINT INPUT ROUTINE.                                 	  5694	 5808
+FLOATING POINT OUTPUT ROUTINE.                                	  5809	 6101
+EXPONENTIATION AND SQUARE ROOT FUNCTION.                      	  6102	 6152
+EXPONENTIATION FUNCTION.                                      	  6153	 6286
+POLYNOMIAL EVALUATOR AND THE RANDOM NUMBER GENERATOR.         	  6287	 6399
+SINE, COSINE AND TANGENT FUNCTIONS.                           	  6400	 6540
+ARCTANGENT FUNCTION.                                          	  6541	 6669
+SYSTEM INITIALIZATION CODE.                                   	  6670	 6955
